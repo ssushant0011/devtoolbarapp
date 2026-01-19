@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "astro": "^0.0.0-toolbar-improvements-20240420123233"
+    "astro": "^5.15.9"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
